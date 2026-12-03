@@ -25,7 +25,13 @@ def parse(puzzle_input: str) -> dict[str, list[tuple[str, int]]]:
     return adjacency_list
 
 
+def find_shortest_path(starting_node: str) -> dict[int, list[str]]:
+    print(starting_node)
+
+
 def part1(data: dict[str, list[tuple[str, int]]]) -> int:
+    for starting_node in data:
+        find_shortest_path(starting_node)
     return 0
 
 
