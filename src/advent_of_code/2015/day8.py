@@ -36,10 +36,6 @@ def parse_escape_characters(data: str) -> str:
             else:
                 raise ValueError("unsupported format")
 
-            # Inspect escape sequence
-            # Append decoded character
-            # Advance by the appropriate amount
-
     return result
 
 
