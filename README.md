@@ -8,6 +8,7 @@ Solutions to [Advent of Code](https://adventofcode.com/) (2015–2025) in python
  
 | Year | python | 
 |------|------|
+|2026 | 1/12   |
 | 2025 | 0/12   | 
 | 2024 | 0/25   | 
 | 2023 | 0/25   | 
